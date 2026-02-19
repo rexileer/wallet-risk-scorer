@@ -1,6 +1,8 @@
 # Wallet Risk Scorer
 
 Сервис оценки риска Ethereum-кошельков на основе фичей (баланс, количество транзакций, возраст, контракт/EOA и др.) и модели Isolation Forest.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49b4b39a-267b-44ed-a985-c7c669c16cc1" />
+<img width="605" height="385" alt="image" src="https://github.com/user-attachments/assets/cb601e7e-ff05-40e9-ae36-3c7d4f030977" />
 
 ## Требования
 
